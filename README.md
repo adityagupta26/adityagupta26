@@ -1,15 +1,18 @@
-# Hi, I'm Aditya 👋
+### Hi, I'm Aditya Gupta
 
-Platform Engineer at **Snabbit** (Bengaluru) — I run production AWS infrastructure end to end: Kubernetes (EKS/ECS), Terraform, GitHub Actions, and an OpenTelemetry-based observability stack.
+Platform & SRE Engineer working with Kubernetes, Terraform, OpenTelemetry, GCP, and AWS.
 
-**What I work on**
+### Featured Project
+- **[InfraGuard Agent](https://github.com/adityagupta26/infra-guard-agent)** ([Live Demo](https://infra-guard-agent.onrender.com)) — Kubernetes manifest auditor for CNCF Pod Security Standards, unified diff patching, and `KubeArmorPolicy` generation (Open Agentic Web 0.3).
 
-- ☁️ **AWS platform engineering** — EKS, ECS, RDS PostgreSQL, ElastiCache, MSK (Kafka), IAM & IRSA
-- 🔭 **Observability** — OpenTelemetry collectors & SDKs, tail sampling, Grafana, Prometheus
-- 🔐 **Infrastructure security** — passwordless IAM database auth, secrets management, least-privilege access
-- 💸 **FinOps** — cloud cost audits, rightsizing, zero-downtime capacity changes
-- 🚀 **CI/CD & deployment platforms** — blue/green & rolling strategies, GitOps pipelines
+### Recent Open-Source Contributions
+- **Prometheus:** [promql: round duration expressions to nearest millisecond](https://github.com/prometheus/prometheus/pull/20596)
+- **Argo CD:** [fix(jwt): avoid JSON round-trip when claims is already jwt.MapClaims](https://github.com/argoproj/argo-cd/pull/31308)
+- **Cilium:** [policy: validate PortRuleHTTP.Host regex in Validate()](https://github.com/cilium/cilium/pull/50296)
+- **Helm:** [fix(storage): return ErrReleaseNotFound from Update](https://github.com/helm/helm/pull/32977)
+- **Docker CLI:** [build: match HTTP(S) URL schemes case-insensitively](https://github.com/docker/cli/pull/7555)
+- **OpenTelemetry Operator:** [ExtensionService ipFamilies](https://github.com/open-telemetry/opentelemetry-operator/pull/5985) · [Namespace-scoped fsGroup](https://github.com/open-telemetry/opentelemetry-operator/pull/5986)
+- **KubeArmor:** [Remove unused CRD types](https://github.com/kubearmor/KubeArmor/pull/3067) · [Document spec.apparmor](https://github.com/kubearmor/KubeArmor/pull/3068)
 
-**Previously:** DevOps at [Skit.ai](https://skit.ai) (real-time voice AI — multi-region Kubernetes, OpenSIPS telephony, HITECH compliance) and [Jio](https://www.jio.com) (ELK stack, Ansible automation for consumer apps at national scale).
-
-**Find me:** [LinkedIn](https://www.linkedin.com/in/aditya-gupta-26200/) · adityagupta2620000@gmail.com
+### Stack
+`Kubernetes` · `Terraform` · `Go` · `Python` · `Docker` · `OpenTelemetry` · `Prometheus` · `GCP` · `AWS`
